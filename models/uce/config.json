@@ -1,0 +1,20 @@
+{
+  "backbone": "uce",
+  "variant": "frozen",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "embedding_dim": 1280,
+  "batch_size": 16,
+  "source_subdir": "source",
+  "upstream": "https://github.com/snap-stanford/UCE.git",
+  "registry_source_revision": "9c416007be15ad6753dc84af4468c1dc10421ab9",
+  "asset_sha256": {
+    "checkpoints/33layer_model.torch": "3f458726196308e171611ed28394b55865708749f82af68cfd7771d5dfee661e",
+    "checkpoints/species_offsets.pkl": "abda5b2bc4018187e408623b292686a061912f449daceb4c9c9603caf0d62538",
+    "checkpoints/species_chrom.csv": "a9e801829ffaf05b5d7e6c6ef12404326cf6796ad561ad62ce701884f07969f5",
+    "checkpoints/protein_embeddings/Homo_sapiens.GRCh38.gene_symbol_to_embedding_ESM2.pt": "a210e1cc7901513999b2bca3836ba9e2f203cd008be4e9a9d6412a2267de9748"
+  }
+}

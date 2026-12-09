@@ -1,0 +1,145 @@
+{
+  "model": "scgpt",
+  "task": "coarse",
+  "classes": [
+    "B_cell",
+    "Dendritic_cell",
+    "Endothelial_cell",
+    "Epithelial_cell",
+    "Erythroid_cell",
+    "Fibroblast",
+    "Macrophage",
+    "Mast_cell",
+    "Monocyte",
+    "Myeloid",
+    "NK_cell",
+    "Neural_glial",
+    "Neuron",
+    "Neutrophil",
+    "Plasma_cell",
+    "Skeletal_muscle",
+    "T_cell",
+    "Tumor_cell"
+  ],
+  "ensemble": "mean_seed_logits",
+  "final_temperature": 1.1774630608968881,
+  "class_acceptance_rules": {
+    "B_cell": {
+      "threshold": 1.000001,
+      "accepted": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "Dendritic_cell": {
+      "threshold": 1.000001,
+      "accepted": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "Endothelial_cell": {
+      "threshold": 0.5207191332887373,
+      "accepted": 4206,
+      "precision": 0.9983357108892059,
+      "coverage": 0.08378819873301725
+    },
+    "Epithelial_cell": {
+      "threshold": 0.3847220164732514,
+      "accepted": 61,
+      "precision": 0.9836065573770492,
+      "coverage": 0.001215187856089884
+    },
+    "Erythroid_cell": {
+      "threshold": 1.000001,
+      "accepted": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "Fibroblast": {
+      "threshold": 0.9550596954653957,
+      "accepted": 95,
+      "precision": 0.9578947368421052,
+      "coverage": 0.0018925056775170325
+    },
+    "Macrophage": {
+      "threshold": 0.9944277530496676,
+      "accepted": 65,
+      "precision": 0.9538461538461539,
+      "coverage": 0.0012948723056695486
+    },
+    "Mast_cell": {
+      "threshold": 1.000001,
+      "accepted": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "Monocyte": {
+      "threshold": 1.000001,
+      "accepted": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "Myeloid": {
+      "threshold": 0.31122540839721546,
+      "accepted": 10997,
+      "precision": 0.9978175866145312,
+      "coverage": 0.2190724730068927
+    },
+    "NK_cell": {
+      "threshold": 1.000001,
+      "accepted": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "Neural_glial": {
+      "threshold": 0.3986309793097214,
+      "accepted": 285,
+      "precision": 0.9508771929824561,
+      "coverage": 0.005677517032551098
+    },
+    "Neuron": {
+      "threshold": 0.4633744956774047,
+      "accepted": 1360,
+      "precision": 0.95,
+      "coverage": 0.02709271285708594
+    },
+    "Neutrophil": {
+      "threshold": 1.000001,
+      "accepted": 0,
+      "precision": null,
+      "coverage": 0.0
+    },
+    "Plasma_cell": {
+      "threshold": 0.37046339433691877,
+      "accepted": 331,
+      "precision": 0.9788519637462235,
+      "coverage": 0.00659388820271724
+    },
+    "Skeletal_muscle": {
+      "threshold": 0.9330638378009013,
+      "accepted": 40,
+      "precision": 0.95,
+      "coverage": 0.0007968444957966453
+    },
+    "T_cell": {
+      "threshold": 0.38543572752695965,
+      "accepted": 3656,
+      "precision": 0.9991794310722101,
+      "coverage": 0.07283158691581337
+    },
+    "Tumor_cell": {
+      "threshold": 0.2772017655236119,
+      "accepted": 27955,
+      "precision": 0.9787157932391343,
+      "coverage": 0.5568946969998805
+    }
+  },
+  "classes_absent_from_validation": [
+    "Mast_cell",
+    "NK_cell"
+  ],
+  "checkpoint_sha256": {
+    "2026": "0b78d6dbd64e7460798206f9fe3e1e1bc1795908d8cd4a08f0766c2b044376e1",
+    "2027": "3ca84256fa234e11f65132297d6f24c9ad3ffef52685f5a2e0ef37a73a394cac",
+    "2028": "c01b686e666628ace2079c64daca4c2748555e57d35195e38b3122cae18b1d03"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "backbone": "geneformer",
+  "variant": "frozen",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "embedding_dim": 768,
+  "batch_size": 16,
+  "source_subdir": "source",
+  "upstream": "https://huggingface.co/ctheodoris/Geneformer",
+  "registry_source_revision": "unavailable_local_official_snapshot",
+  "asset_sha256": {
+    "checkpoints/Geneformer-V2-104M/config.json": "467d4492f0dd53b4d60afffe20812db484ca1cf9fdbeb6a6e060e93564f70859",
+    "checkpoints/Geneformer-V2-104M/model.safetensors": "fff5cba29ddd8792991fa77b4872246fbe548a178cebda3775cdc72b67780e7f"
+  },
+  "source_sha256": {
+    "geneformer/ensembl_mapping_dict_gc104M.pkl": "0819bcbd869cfa14279449b037eb9ed1d09a91310e77bd1a19d927465030e95c",
+    "geneformer/gene_median_dictionary_gc104M.pkl": "a51c53f6a771d64508dfaf61529df70e394c53bd20856926117ae5d641a24bf5",
+    "geneformer/gene_name_id_dict_gc104M.pkl": "fabfa0c2f49c598c59ae432a32c3499a5908c033756c663b5e0cddf58deea8e1",
+    "geneformer/token_dictionary_gc104M.pkl": "67c445f4385127adfc48dcc072320cd65d6822829bf27dd38070e6e787bc597f",
+    "geneformer/tokenizer.py": "689b71a916b75fa618fbb460a7fc460c3ab32d41e4f98064efb0ebb3ee921002",
+    "geneformer/emb_extractor.py": "50d4eee1677b376f4d2c50887558450fdd39150c4ed902833e9929f25f17adb0"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "backbone": "transcriptformer",
+  "variant": "frozen",
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "embedding_dim": 2048,
+  "batch_size": 4,
+  "source_subdir": "source/src",
+  "upstream": "https://github.com/czi-ai/transcriptformer.git",
+  "registry_source_revision": "c943a89a4de9511a8ab1010715bf1cfa8827cc99",
+  "asset_sha256": {
+    "checkpoints/tf_sapiens/config.json": "2413d512e8fdd550389bc574dc465357e943e23b4411cab6d23423af08095c2f",
+    "checkpoints/tf_sapiens/model_weights.pt": "eff027e7393f92a32cadcbb2e13a917e24b62b71341571bf40f38ff6ec6d3021",
+    "checkpoints/tf_sapiens/vocabs/homo_sapiens_gene.h5": "676640be87ba4ba7ea7af8d9dc470a8ae8be02768989478027dec5fe61f465e2",
+    "checkpoints/tf_sapiens/vocabs/assay_vocab.json": "0c405e4ead45a4b8350d8e874f834273efdd3f7ad4669b52d3e3727fb4fe70af"
+  }
+}
