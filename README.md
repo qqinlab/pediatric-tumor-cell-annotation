@@ -1,5 +1,10 @@
 # Pediatric tumor cell annotation
 
+> **29 December 2026 · [Eight-model ScPCA benchmark](benchmark/20261229/README.md)**  
+> Compare six frozen encoders and two fine-tuned variants on 18,850 held-out cells. [Results table](benchmark/20261229/heldout_summary.tsv) · [Paired changes](benchmark/20261229/finetuning_gain.tsv). This exploratory v8 study uses 17 classes and reports cell-level macro-F1. The inference instructions and weights below describe the earlier v63 release.
+
+## Earlier v63 release
+
 Cell-type annotation for human pediatric tumor single-cell RNA-seq samples. This release contains six frozen-encoder classifiers and a fine-tuned scGPT classifier. Each predicts the same 18 broad cell types and can return an uncertain call. The full-volume v63 scGPT configuration fine-tunes the last two transformer blocks with a 1,200-token limit.
 
 ## Models
